@@ -1,17 +1,17 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-2026-12-21-811b5c-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-2026-12-21-811b5c-light.svg" />
-    <img src="./assets/profile-2026-12-21-811b5c-light.svg" width="100%" alt="Dive into my code. Many tools, one calm workflow. Things I have built." />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/profile-2026-12-22-a3acdc-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/profile-2026-12-22-a3acdc-light.svg" />
+    <img src="./assets/profile-2026-12-22-a3acdc-light.svg" width="100%" alt="Dive into my code. Many tools, one calm workflow. Things I have built." />
   </picture>
 </p>
 
 <p align="center">
   <a href="https://portfolio-kappa-azure-bhhoh68iit.vercel.app/">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-2026-12-21-811b5c-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-2026-12-21-811b5c-light.svg" />
-      <img src="./assets/footer-2026-12-21-811b5c-light.svg" width="100%" alt="Let's build something lasting. Visit portfolio.harshalekamge.com" />
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/footer-2026-12-22-a3acdc-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="./assets/footer-2026-12-22-a3acdc-light.svg" />
+      <img src="./assets/footer-2026-12-22-a3acdc-light.svg" width="100%" alt="Let's build something lasting. Visit portfolio.harshalekamge.com" />
     </picture>
   </a>
 </p>
@@ -51,8 +51,8 @@ https://portfolio.harshalekamge.com/
 
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="./assets/bottom-2026-12-21-811b5c-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="./assets/bottom-2026-12-21-811b5c-light.svg" />
-    <img src="./assets/bottom-2026-12-21-811b5c-light.svg" width="100%" alt="Harsha Lekamge — Software Engineer, Data Science at SLIIT" />
+    <source media="(prefers-color-scheme: dark)" srcset="./assets/bottom-2026-12-22-a3acdc-dark.svg" />
+    <source media="(prefers-color-scheme: light)" srcset="./assets/bottom-2026-12-22-a3acdc-light.svg" />
+    <img src="./assets/bottom-2026-12-22-a3acdc-light.svg" width="100%" alt="Harsha Lekamge — Software Engineer, Data Science at SLIIT" />
   </picture>
 </p>
